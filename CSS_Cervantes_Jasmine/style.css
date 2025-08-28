@@ -1,0 +1,34 @@
+body {background: linear-gradient(to bottom, lightseagreen, pink);}
+h1 {
+    color: beige; 
+    font-family: 'arial narrow'; 
+    font-size: 80px; 
+    padding: 70px;
+}
+
+.div1 {
+    background-color: #ffcdd3; 
+    width: 29%; /*this is what makes the div move*/
+    height: 200px;
+    margin: 50px;
+    font-family: 'franklin gothic medium';
+    color: #ff859d;
+    padding: 30px;
+    font-size: 70px;
+    border: 12px dotted #ff6e7b;
+    border-radius: 30px
+}
+
+.div2{
+    background-color: rgb(209, 254, 231); 
+    width: 200px;
+    height: 200px;
+    margin: 50px;
+    font-family: 'franklin gothic medium';
+    color: #77cfa2;
+    padding: 30px;
+    font-size: 80px;
+    border-top: 20px solid #47a685;
+    border-radius: 100px;
+}
+    
